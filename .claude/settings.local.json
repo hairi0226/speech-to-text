@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(python --version 2>&1)",
+      "PowerShell(python -c \"print\\('hello'\\)\" 2>&1)",
+      "PowerShell(& \"C:\\\\Users\\\\jhr59\\\\AppData\\\\Local\\\\Programs\\\\Python\\\\Python312\\\\python.exe\" --version)",
+      "PowerShell(& \"C:\\\\Users\\\\jhr59\\\\AppData\\\\Local\\\\Python\\\\bin\\\\python.exe\" -m pip show python-docx 2>&1)",
+      "PowerShell(& \"C:\\\\anaconda\\\\python.exe\" -m pip show python-docx 2>&1)",
+      "PowerShell(& \"D:\\\\Anaconda3\\\\envs\\\\python39gpu\\\\python.exe\" -c \"from docx import Document; print\\('docx ok'\\)\" 2>&1)",
+      "PowerShell(py -c \"import sys; print\\(sys.version\\)\")",
+      "PowerShell(py -c \"import docx; doc = docx.Document\\(r'd:\\\\Speech to text\\\\transcripts\\\\?�� 260513_130602_20260514_171237.docx'\\); texts = [p.text for p in doc.paragraphs if p.text.strip\\(\\)]; print\\(len\\(texts\\)\\); [print\\(repr\\(t[:300]\\)\\) for t in texts[:80]]\" 2>&1)",
+      "PowerShell(py -m pip install python-docx 2>&1)",
+      "PowerShell(Get-Content \"$env:TEMP\\\\docx_output.txt\" -Encoding utf8 | Select-Object -Skip 20)"
+    ]
+  }
+}
